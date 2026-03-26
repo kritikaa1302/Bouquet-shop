@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Bloomingdale | Beautiful Flower Shop</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Navbar -->
+        <nav class="navbar" id="navbar">
+            <div class="nav-container">
+                <div class="logo" id="homeBtn">
+    <i class="fas fa-seedling"></i>
+    <div class="logo-text">
+        <span class="brand-name">Blooming<span>dale</span></span>
+        <span class="brand-tagline">by Grover's</span>
+    </div>
+</div>
+                <div class="nav-links">
+                    <button class="nav-link active" data-section="hero">Home</button>
+                    <button class="nav-link" data-section="shop">Collection</button>
+                    <button class="nav-link" data-section="about">Story</button>
+                    <button class="nav-link" data-section="contact">Contact</button>
+                </div>
+                <div class="cart-icon" id="cartIcon">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero Section with rotating background -->
+        <section id="hero" class="hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1 class="fade-up">Where <span class="highlight">Blooms</span> Speak Louder</h1>
+                <p class="fade-up delay-1">Handcrafted floral artistry, delivered with love. Elevate your moments with nature's finest petals.</p>
+                <div class="hero-buttons fade-up delay-2">
+                    <button class="btn-primary" id="exploreBtn">Explore Bouquets <i class="fas fa-arrow-right"></i></button>
+<button class="btn-secondary" id="storyBtn">Our Story <i class="fas fa-play-circle"></i></button>                </div>
+                <div class="scroll-down" id="scrollDown">
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+            </div>
+        </section>
+        <!--Seasonal spotlights-->
+  <section id="seasonal-spotlight" class="seasonal-spotlight">
+            <div class="container">
+                <div class="spotlight-card">
+                    <div class="spotlight-content">
+                        <span class="section-tag">🌼 Flower of the Month</span>
+                        <h2>Golden Hour Bouquet</h2>
+                        <p>Bright sunflowers, marigolds, and wildflowers – a burst of joy. Limited time offer!</p>
+                        <div class="countdown" id="countdown">
+                            <div class="countdown-item"><span id="days">00</span> Days</div>
+                            <div class="countdown-item"><span id="hours">00</span> Hrs</div>
+                            <div class="countdown-item"><span id="minutes">00</span> Mins</div>
+                            <div class="countdown-item"><span id="seconds">00</span> Secs</div>
+                        </div>
+<button id="spotlightShopBtn" class="btn-primary">Shop Now</button>                    </div>
+                    <div class="spotlight-image">
+                        <img src="https://image.floranext.com/instances/flordel_nyc/catalog/product/s/u/sunflowers_and_marigolds_689ce02bf40b3.png.webp?h=800&w=800&r=255&g=255&b=255" alt="Golden Hour Bouquet">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Shop Section -->
+        <section id="shop" class="shop">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Fresh from the field</span>
+                    <h2>Curated <span>Collections</span></h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <!-- Filter Buttons -->
+                <div class="filter-buttons" id="filterButtons">
+                    <button class="filter-btn active" data-filter="all">All Blooms</button>
+                    <button class="filter-btn" data-filter="romantic">Romance</button>
+                    <button class="filter-btn" data-filter="calm">Calm</button>
+                    <button class="filter-btn" data-filter="vibrant">Vibrant</button>
+                    <button class="filter-btn" data-filter="elegant">Elegant</button>
+                    <button class="filter-btn" data-filter="luxury">Luxury</button>
+                </div>
+
+                <!-- Products Grid -->
+                <div class="products-grid" id="productsGrid"></div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-image">
+                        <img src="https://i.pinimg.com/736x/33/c2/3c/33c23c6570d251abd1d20c1be199b32e.jpg" alt="Floral Designer">
+                    </div>
+                    <div class="about-text">
+                        <span class="section-tag">Our Philosophy</span>
+                        <h2>Blooms with <span>soul</span></h2>
+                        <p><b><i>Bloomingdale</i></b> believes every bouquet tells a unique story. We source sustainably from local growers and design each arrangement to evoke emotion, whether it's love, gratitude, or a quiet moment of beauty.</p>
+                      <i>  <p>We believe flowers are more than decorations—they’re emotions made visible. That’s why we work directly with local farmers, ensuring every stem is fresh, sustainable, and full of life. From the first cut to the final ribbon, each arrangement is made with care by our team of floral artists.</p></i>
+                        <div class="features">
+                            <div class="feature">
+                                <i class="fas fa-truck-fast"></i>
+                                <p>Same-day delivery</p>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-hand-holding-heart"></i>
+                                <p>Hand-tied with care</p>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-recycle"></i>
+                                <p>Eco-friendly wraps</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <div class="contact-content">
+                    <i class="fas fa-envelope-open-text"></i>
+                    <h2>Stay in the <span>bloom loop</span></h2>
+                    <p>Subscribe for floral tips, exclusive offers, and seasonal inspirations.</p>
+                    <div class="newsletter-form">
+                        <input type="email" id="newsletterEmail" placeholder="Your email address">
+                        <button id="subscribeBtn">Bloom Me</button>
+                    </div>
+                    <div id="subscribeMessage" class="subscribe-message" style="display: none;"></div>
+                </div>
+            </div>
+        </section>
+
+         <!-- Custom Order Inquiry Form (NEW) -->
+        <section id="custom-order" class="custom-order">
+            <div class="container">
+                <div class="custom-order-content">
+                    <div class="section-header">
+                        <span class="section-tag">Create Your Own</span>
+                        <h2>Custom <span>Arrangement</span></h2>
+                        <div class="section-divider"></div>
+                    </div>
+                    <form id="customOrderForm">
+                        <div class="form-row">
+                            <input type="text" id="orderName" placeholder="Your Name *" required>
+                            <input type="email" id="orderEmail" placeholder="Email Address *" required>
+                        </div>
+                        <div class="form-row">
+                            <input type="text" id="orderOccasion" placeholder="Occasion (e.g., Anniversary, Birthday)">
+                            <input type="text" id="orderFlowers" placeholder="Favorite Flowers (optional)">
+                        </div>
+                        <textarea id="orderMessage" rows="4" placeholder="Tell us about your vision..."></textarea>
+                        <button type="submit" class="btn-primary">Send Inquiry</button>
+                    </form>
+                    <div id="orderSuccess" class="success-message" style="display: none;">✨ Thanks! We'll get back to you soon.</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-section">
+                        <h3>Bloomingdale</h3>
+                        <p>Floral artistry because- <i>"Every stem tells a story"</i></p>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Explore</h4>
+                        <ul>
+                            <li>Same-day delivery</li>
+                            <li>Weddings & Events</li>
+                            <li>Corporate Gifting</li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Connect</h4>
+                        <div class="social-icons">
+                            <i class="fab fa-instagram"></i>
+                            <i class="fab fa-pinterest"></i>
+                            <i class="fab fa-facebook-f"></i>
+                        </div>
+                        <p class="copyright">© 2025 Bloomingdale. All rights reserved.</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Cart Sidebar -->
+    <div id="cartSidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-basket"></i> Your Petals</h3>
+            <button id="closeCart" class="close-cart">&times;</button>
+        </div>
+        <div id="cartItems" class="cart-items"></div>
+       <div class="cart-footer" id="cartFooter" style="display: none;">
+    <div class="gift-message">
+        <label for="giftMessage"><i class="fas fa-gift"></i> Add a gift note (optional)</label>
+        <textarea id="giftMessage" rows="2" placeholder="Your personal message..."></textarea>
+    </div>
+    <div class="cart-total">
+        <span>Total</span>
+        <span id="cartTotal">$0</span>
+    </div>
+    <button id="checkoutBtn" class="checkout-btn">Proceed to Checkout 🌷</button>
+</div>
+     </div>
+        <!-- Product Detail Modal -->
+<div id="productModal" class="modal">
+    <div class="modal-content">
+        <span class="modal-close">&times;</span>
+        <div class="modal-body">
+            <h2 id="modalTitle"></h2>
+            <div class="modal-details">
+                <div class="modal-image">
+                    <img id="modalImage" src="" alt="">
+                </div>
+                <div class="modal-info">
+                    <p id="modalFragrance"><strong>Fragrance:</strong> <span></span></p>
+                    <p id="modalBeauty"><strong>Beauty:</strong> <span></span></p>
+                    <p id="modalSignificance"><strong>Significance:</strong> <span></span></p>
+                    <p id="modalPrice"><strong>Price:</strong> <span></span></p>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+            <!-- Quiz Modal (NEW) -->
+        <div id="quizModal" class="modal">
+            <div class="modal-content quiz-modal">
+                <span class="modal-close" id="closeQuiz">&times;</span>
+                <div class="modal-body">
+                    <h2>Find Your Perfect Bloom</h2>
+                    <p>Answer a few quick questions and we'll suggest the ideal bouquet for you.</p>
+                    <div id="quizQuestions">
+                        <div class="quiz-question">
+                            <label>What's the occasion?</label>
+                            <select id="occasion">
+                                <option value="romantic">Romantic (Anniversary, Date)</option>
+                                <option value="calm">Get Well / Relaxation</option>
+                                <option value="vibrant">Celebration (Birthday, Success)</option>
+                                <option value="elegant">Just Because / Gratitude</option>
+                                <option value="luxury">Luxury / Grand Gesture</option>
+                            </select>
+                        </div>
+                        <div class="quiz-question">
+                            <label>What's your favorite color?</label>
+                            <select id="favColor">
+                                <option value="romantic">Pink / Blush</option>
+                                <option value="calm">Purple / Lavender</option>
+                                <option value="vibrant">Yellow / Orange</option>
+                                <option value="elegant">White / Cream</option>
+                                <option value="luxury">Red / Deep Burgundy</option>
+                            </select>
+                        </div>
+                        <div class="quiz-question">
+                            <label>What mood do you want to convey?</label>
+                            <select id="mood">
+                                <option value="romantic">Love & Passion</option>
+                                <option value="calm">Peace & Serenity</option>
+                                <option value="vibrant">Joy & Energy</option>
+                                <option value="elegant">Elegance & Grace</option>
+                                <option value="luxury">Sophistication & Luxury</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button id="submitQuiz" class="btn-primary">Find My Bouquet</button>
+                    <div id="quizResult" style="display: none; margin-top: 20px;"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Floating Quiz Button (NEW) -->
+        <button id="quizFloater" class="floating-quiz">
+            <i class="fas fa-question-circle"></i> Find Your Bloom
+        </button>
+    <!-- Overlay -->
+    <div id="overlay" class="overlay"></div>
+    <!-- Floating Cart Button -->
+    <button id="floatingCart" class="floating-cart">
+        <i class="fas fa-shopping-bag"></i>
+        <span id="floatingCartCount">0</span>
+    </button>
+    <!-- Checkout Modal -->
+<div id="checkoutModal" class="modal">
+    <div class="modal-content" style="max-width: 500px;">
+        <span class="modal-close" id="closeCheckout">&times;</span>
+        <div class="modal-body">
+            <h2>Complete Your Order</h2>
+            <form id="checkoutForm">
+                <div class="form-group">
+                    <label>Full Name *</label>
+                    <input type="text" id="checkoutName" required>
+                </div>
+                <div class="form-group">
+                    <label>Email *</label>
+                    <input type="email" id="checkoutEmail" required>
+                </div>
+                <div class="form-group">
+                    <label>Phone *</label>
+                    <input type="tel" id="checkoutPhone" required>
+                </div>
+                <div class="form-group">
+                    <label>Delivery Address *</label>
+                    <textarea id="checkoutAddress" rows="2" required></textarea>
+                </div>
+                <div id="checkoutSummary" class="checkout-summary"></div>
+                <div class="checkout-total" id="checkoutTotal"></div>
+                <button type="submit" class="btn-primary" style="width: 100%;">Place Order</button>
+            </form>
+            <div id="checkoutSuccess" class="success-message" style="display: none;"></div>
+        </div>
+    </div>
+</div>
+    <script src="script.js"></script>
+    
+</body>
+</html>
+
